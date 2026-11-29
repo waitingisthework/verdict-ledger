@@ -1694,3 +1694,12 @@ date,symbol,name,verdict,source,recorded
 2026-10-29,CB,Chubb Limited,monitor,gbl,2026-11-28
 2026-10-29,GOOGL,Alphabet Inc.,monitor,gbl,2026-11-28
 2026-10-29,HONA,Honeywell Aerospace Inc.,speculative,gbl,2026-11-28
+2026-10-30,4507,"Shionogi & Co., Ltd.",monitor,gbl,2026-11-29
+2026-10-30,5076,INFRONEER Holdings Inc.,speculative,gbl,2026-11-29
+2026-10-30,AXS,AXIS Capital Holdings Limited,monitor,mecanic,2026-11-29
+2026-10-30,CEPU,Central Puerto S.A.,monitor,gbl,2026-11-29
+2026-10-30,EVR,Evercore Inc. Class A,monitor,mecanic,2026-11-29
+2026-10-30,GDDY,GoDaddy Inc.,monitor,mecanic,2026-11-29
+2026-10-30,JNJ,Johnson & Johnson,monitor,mecanic,2026-11-29
+2026-10-30,PYPL,"PayPal Holdings, Inc.",speculative,mecanic,2026-11-29
+2026-10-30,UNH,UnitedHealth Group Incorporated,speculative,mecanic,2026-11-29
