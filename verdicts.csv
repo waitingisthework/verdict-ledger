@@ -1703,3 +1703,9 @@ date,symbol,name,verdict,source,recorded
 2026-10-30,JNJ,Johnson & Johnson,monitor,mecanic,2026-11-29
 2026-10-30,PYPL,"PayPal Holdings, Inc.",speculative,mecanic,2026-11-29
 2026-10-30,UNH,UnitedHealth Group Incorporated,speculative,mecanic,2026-11-29
+2026-10-31,003350,"Hankook Cosmetics Manufacturing Co., Ltd.",monitor,gbl,2026-11-30
+2026-10-31,6781,"Advanced Energy Solution Holding Co., Ltd.",interesting,gbl,2026-11-30
+2026-10-31,BLCO,Bausch + Lomb Corporation,avoid,mecanic,2026-11-30
+2026-10-31,DCI,"Donaldson Company, Inc.",buy,gbl,2026-11-30
+2026-10-31,DLO,DLocal Limited,monitor,gbl,2026-11-30
+2026-10-31,TAPG,PT Triputra Agro Persada Tbk,monitor,gbl,2026-11-30
