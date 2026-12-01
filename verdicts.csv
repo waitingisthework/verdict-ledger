@@ -1709,3 +1709,9 @@ date,symbol,name,verdict,source,recorded
 2026-10-31,DCI,"Donaldson Company, Inc.",buy,gbl,2026-11-30
 2026-10-31,DLO,DLocal Limited,monitor,gbl,2026-11-30
 2026-10-31,TAPG,PT Triputra Agro Persada Tbk,monitor,gbl,2026-11-30
+2026-11-01,ACIC,American Coastal Insurance Corporation,monitor,mecanic,2026-12-01
+2026-11-01,APAM,Artisan Partners Asset Management Inc,speculative,mecanic,2026-12-01
+2026-11-01,CAAP,Corporacion America Airports S.A.,monitor,gbl,2026-12-01
+2026-11-01,GCBC,"Greene County Bancorp, Inc.",interesting,mecanic,2026-12-01
+2026-11-01,MHGVY,Mowi ASA,monitor,gbl,2026-12-01
+2026-11-01,PDEX,"Pro-Dex, Inc.",monitor,gbl,2026-12-01
