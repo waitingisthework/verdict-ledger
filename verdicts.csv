@@ -1715,3 +1715,10 @@ date,symbol,name,verdict,source,recorded
 2026-11-01,GCBC,"Greene County Bancorp, Inc.",interesting,mecanic,2026-12-01
 2026-11-01,MHGVY,Mowi ASA,monitor,gbl,2026-12-01
 2026-11-01,PDEX,"Pro-Dex, Inc.",monitor,gbl,2026-12-01
+2026-11-02,052400,"KONA I CO., LTD.",interesting,gbl,2026-12-02
+2026-11-02,6138,Anpec Electronics Corporation,monitor,gbl,2026-12-02
+2026-11-02,ACN,Accenture plc Class A,monitor,gbl,2026-12-02
+2026-11-02,CMRY,PT Cisarua Mountain Dairy Tbk,strong_buy,gbl,2026-12-02
+2026-11-02,CMTV,Community Bancorp.,monitor,mecanic,2026-12-02
+2026-11-02,CRCT,"Cricut, Inc.",speculative,gbl,2026-12-02
+2026-11-02,THG,"The Hanover Insurance Group, Inc.",monitor,mecanic,2026-12-02
