@@ -1722,3 +1722,22 @@ date,symbol,name,verdict,source,recorded
 2026-11-02,CMTV,Community Bancorp.,monitor,mecanic,2026-12-02
 2026-11-02,CRCT,"Cricut, Inc.",speculative,gbl,2026-12-02
 2026-11-02,THG,"The Hanover Insurance Group, Inc.",monitor,mecanic,2026-12-02
+2026-11-03,5246,Westports Holdings Berhad,interesting,gbl,2026-12-03
+2026-11-03,ABBV,AbbVie Inc.,monitor,gbl,2026-12-03
+2026-11-03,ABNB,"Airbnb, Inc.",monitor,gbl,2026-12-03
+2026-11-03,ACGL,Arch Capital Group Ltd.,monitor,gbl,2026-12-03
+2026-11-03,ADBE,Adobe Inc.,monitor,gbl,2026-12-03
+2026-11-03,AEE,Ameren Corporation,speculative,gbl,2026-12-03
+2026-11-03,APP,AppLovin Corporation,monitor,gbl,2026-12-03
+2026-11-03,AZN,AstraZeneca PLC,interesting,gbl,2026-12-03
+2026-11-03,BSX,Boston Scientific Corporation,speculative,mecanic,2026-12-03
+2026-11-03,CHKP,Check Point Software Technologies Ltd.,interesting,gbl,2026-12-03
+2026-11-03,DOX,Amdocs Limited,interesting,gbl,2026-12-03
+2026-11-03,DPZ,"Domino's Pizza, Inc.",monitor,gbl,2026-12-03
+2026-11-03,ESEA,Euroseas Ltd.,monitor,gbl,2026-12-03
+2026-11-03,FDS,FactSet Research Systems Inc.,monitor,gbl,2026-12-03
+2026-11-03,INCY,Incyte Corporation,speculative,mecanic,2026-12-03
+2026-11-03,KSPI,Joint Stock Company Kaspi.kz,interesting,gbl,2026-12-03
+2026-11-03,NFLX,"Netflix, Inc.",interesting,gbl,2026-12-03
+2026-11-03,NVO,Novo Nordisk A/S,monitor,gbl,2026-12-03
+2026-11-03,TME,Tencent Music Entertainment Group,monitor,gbl,2026-12-03
