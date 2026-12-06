@@ -1768,3 +1768,21 @@ date,symbol,name,verdict,source,recorded
 2026-11-05,NMIH,"NMI Holdings, Inc.",monitor,gbl,2026-12-05
 2026-11-05,OBT,"Orange County Bancorp, Inc.",monitor,mecanic,2026-12-05
 2026-11-05,UNI,Unipol Assicurazioni S.p.A.,monitor,gbl,2026-12-05
+2026-11-06,095610,"TES Co., Ltd.",speculative,gbl,2026-12-06
+2026-11-06,319660,PSK Inc.,speculative,gbl,2026-12-06
+2026-11-06,6894,Waste Recovery Technology Inc,monitor,gbl,2026-12-06
+2026-11-06,AGX,"Argan, Inc.",monitor,gbl,2026-12-06
+2026-11-06,BBCA,PT Bank Central Asia Tbk,interesting,gbl,2026-12-06
+2026-11-06,CARG,"CarGurus, Inc. Class A",interesting,gbl,2026-12-06
+2026-11-06,CBOE,"Cboe Global Markets, Inc.",monitor,mecanic,2026-12-06
+2026-11-06,CMRY,PT Cisarua Mountain Dairy Tbk,buy,gbl,2026-12-06
+2026-11-06,DFKUY,"Daifuku Co., Ltd. Sponsored ADR",monitor,gbl,2026-12-06
+2026-11-06,FLEX,Flex Ltd.,speculative,gbl,2026-12-06
+2026-11-06,HIG,"The Hartford Insurance Group, Inc.",interesting,mecanic,2026-12-06
+2026-11-06,ISRG,"Intuitive Surgical, Inc.",monitor,gbl,2026-12-06
+2026-11-06,LBW,Lubawa S.A.,interesting,gbl,2026-12-06
+2026-11-06,MCO,Moody's Corporation,monitor,gbl,2026-12-06
+2026-11-06,MULT3,Multiplan Empreendimentos Imobiliários S.A.,interesting,gbl,2026-12-06
+2026-11-06,QCOM,QUALCOMM Incorporated,buy,gbl,2026-12-06
+2026-11-06,UBER,"Uber Technologies, Inc.",speculative,mecanic,2026-12-06
+2026-11-06,UNTY,"Unity Bancorp, Inc.",interesting,gbl,2026-12-06
