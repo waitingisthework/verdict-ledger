@@ -1,4 +1,4 @@
-v1.1 · 2026-11-19
+v1.2 · 2026-12-07
 
 # Methodology of Waiting Is the Work
 
@@ -169,3 +169,15 @@ Every analysis is published in full, for everyone, 30 days after it is written: 
 - 2026-10-21: the IRR no longer assumes the gap between price and value always closes within the horizon; a market-dependent chance that the discount stays is blended in. The estimate of value did not change, only the return expected from it.
 
 Source: https://waitingisthework.com/methodology/ (English), as of 2026-10-27.
+
+## 13. Score-change observer
+
+Added in v1.2 (2026-12-07). The observer is published on the track-record page (https://waitingisthework.com/track-record/#score-observer); this section restates it.
+
+The ledger records every change of a company's GBL v3.1 score in `score_changes.csv`: date, symbol, previous and new score, the total change, the part that comes from criteria that do not look at price, the part that comes from price-based criteria, and the return in excess of the equal-weight average of every company in the tracker, in the stock's own currency, 21, 63 and 126 trading days after the first close following the evaluation. A horizon cell is empty until the horizon is complete and is then filled once; a row already written is never rewritten.
+
+Only changes between two evaluations by the same method are counted; a change across a method version, and days on which more than 100 companies were re-scored at once, are left out. A change is listed only after the 30-day embargo (section 11).
+
+A monthly snapshot in `score_observer_summary.csv` reports, per measure and horizon, the mean monthly rank IC between the size of the change and the excess return, the mean excess return of the fifth of changes with the largest rise in score minus that of the fifth with the largest fall, the number of observations and the minimum detectable IC. A month already written is not rewritten. An IC below the minimum detectable IC cannot be told apart from zero.
+
+It is an observer, not evidence: it does not claim that a score change says anything about later returns, and it promises no return. The price part is circular, because the price-based criteria rise after a price falls. The pairing, the split of the change and the statistics were fixed before the data were examined; formal re-runs of the test are planned for March 2027 (one month) and June 2027 (three months). No verdict, score or label changes with this section.
