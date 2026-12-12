@@ -1864,3 +1864,13 @@ date,symbol,name,verdict,source,recorded
 2026-11-11,MELI,"MercadoLibre, Inc.",monitor,gbl,2026-12-11
 2026-11-11,PRDO,Perdoceo Education Corporation,monitor,mecanic,2026-12-11
 2026-11-11,SPNT,SiriusPoint Ltd.,speculative,gbl,2026-12-11
+2026-11-12,483650,"d'Alba Global Co., Ltd.",buy,gbl,2026-12-12
+2026-11-12,AVGO,Broadcom Inc.,monitor,gbl,2026-12-12
+2026-11-12,CCJ,Cameco Corporation,monitor,gbl,2026-12-12
+2026-11-12,CINF,Cincinnati Financial Corporation,monitor,mecanic,2026-12-12
+2026-11-12,CNC,Centene Corporation,avoid,mecanic,2026-12-12
+2026-11-12,INDF,PT Indofood Sukses Makmur Tbk,buy,gbl,2026-12-12
+2026-11-12,LLY,Eli Lilly and Company,interesting,gbl,2026-12-12
+2026-11-12,MC,"LVMH Moët Hennessy - Louis Vuitton, SE",monitor,gbl,2026-12-12
+2026-11-12,MELI,"MercadoLibre, Inc.",monitor,gbl,2026-12-12
+2026-11-12,TGMA3,Tegma Gestão Logística S.A.,interesting,gbl,2026-12-12
