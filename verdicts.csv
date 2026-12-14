@@ -1888,3 +1888,423 @@ date,symbol,name,verdict,source,recorded
 2026-11-13,NVDA,NVIDIA Corporation,monitor,gbl,2026-12-13
 2026-11-13,REZI,"Resideo Technologies, Inc.",speculative,mecanic,2026-12-13
 2026-11-13,SSD,"Simpson Manufacturing Co., Inc.",monitor,mecanic,2026-12-13
+2026-11-14,033780,KT&G Corporation,interesting,gbl,2026-12-14
+2026-11-14,187870,"DEVICE CO.,Ltd (fostă Device ENG)",monitor,gbl,2026-12-14
+2026-11-14,1961,"Sanki Engineering Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-14,299A,"Kurashiru, Inc.",monitor,gbl,2026-12-14
+2026-11-14,6197,"Jess-Link Products Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-14,690D,"Haier Smart Home Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-14,BIO,Biofarm S.A.,monitor,gbl,2026-12-14
+2026-11-14,BRK.B,Berkshire Hathaway Inc. (clasa B),monitor,gbl,2026-12-14
+2026-11-14,CPA,"Copa Holdings, S.A.",interesting,gbl,2026-12-14
+2026-11-14,EAI,Electro-Alfa International S.A.,monitor,gbl,2026-12-14
+2026-11-14,EBS,Erste Group Bank AG,interesting,gbl,2026-12-14
+2026-11-14,FMC,FMC Corporation,speculative,gbl,2026-12-14
+2026-11-14,MWA,"Mueller Water Products, Inc.",interesting,mecanic,2026-12-14
+2026-11-14,REC,Recordati Industria Chimica e Farmaceutica S.p.A.,monitor,gbl,2026-12-14
+2026-11-14,SBC,SBC Medical Group Holdings Inc,speculative,gbl,2026-12-14
+2026-11-14,TSLA,"Tesla, Inc.",avoid,mecanic,2026-12-14
+2026-11-15,3989,"Sharingtechnology, Inc.",monitor,gbl,2026-12-14
+2026-11-15,AFL,Aflac Incorporated,monitor,mecanic,2026-12-14
+2026-11-15,ALRIB,Riber S.A.,monitor,gbl,2026-12-14
+2026-11-15,ICBP,PT Indofood CBP Sukses Makmur Tbk,interesting,gbl,2026-12-14
+2026-11-15,INSP,"Inspire Medical Systems, Inc.",avoid,mecanic,2026-12-14
+2026-11-15,KEYS,Keystone Law Group plc,interesting,gbl,2026-12-14
+2026-11-15,PPHC,"Public Policy Holding Company, Inc.",buy,gbl,2026-12-14
+2026-11-15,PRI,"Primerica, Inc.",interesting,mecanic,2026-12-14
+2026-11-15,SMCI,"Super Micro Computer, Inc.",speculative,mecanic,2026-12-14
+2026-11-15,UVE,"Universal Insurance Holdings, Inc.",interesting,mecanic,2026-12-14
+2026-11-16,003100,"SUN KWANG CO., Ltd.",interesting,gbl,2026-12-14
+2026-11-16,2753,Bafang Yunji International Company Limited,interesting,gbl,2026-12-14
+2026-11-16,3983,"oRo Co., Ltd.",buy,gbl,2026-12-14
+2026-11-16,461300,"i-Scream Media Co., Ltd.",buy,gbl,2026-12-14
+2026-11-16,5511,"Te Chang Construction Co., Ltd.",buy,gbl,2026-12-14
+2026-11-16,6525,"GEM Services, Inc.",interesting,gbl,2026-12-14
+2026-11-16,6664,"Group Up Industrial Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-16,CRCT,"Cricut, Inc.",speculative,gbl,2026-12-14
+2026-11-16,HCI,"HCI Group, Inc.",interesting,gbl,2026-12-14
+2026-11-16,PPHC,"Public Policy Holding Company, Inc.",speculative,gbl,2026-12-14
+2026-11-17,003100,"SUN KWANG CO., Ltd.",monitor,gbl,2026-12-14
+2026-11-17,084370,"Eugene Technology Co., Ltd.",avoid,gbl,2026-12-14
+2026-11-17,147830,"Cheryong Industrial Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-17,2404,"United Integrated Services Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-17,2471,Ares International Corp.,interesting,gbl,2026-12-14
+2026-11-17,2597,"Ruentex Engineering & Construction Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-17,260970,"S&D Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-17,4766,"Nan Pao Resins Chemical Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-17,6146,Sporton International Inc.,interesting,gbl,2026-12-14
+2026-11-17,6651,Cystech Electronics Corp.,monitor,gbl,2026-12-14
+2026-11-17,6861,InnoCare Optoelectronics Corp.,speculative,gbl,2026-12-14
+2026-11-17,9981,"Shenzhen Woer Heat-Shrinkable Material Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-17,CF,"CF Industries Holdings, Inc.",monitor,mecanic,2026-12-14
+2026-11-17,CRUS,"Cirrus Logic, Inc.",monitor,mecanic,2026-12-14
+2026-11-17,ELMD,"Electromed, Inc.",monitor,mecanic,2026-12-14
+2026-11-17,EVER,"EverQuote, Inc. Class A",speculative,mecanic,2026-12-14
+2026-11-17,EVR,Evercore Inc. Class A,monitor,mecanic,2026-12-14
+2026-11-17,HLNE,Hamilton Lane Incorporated Class A,monitor,mecanic,2026-12-14
+2026-11-17,KINS,"Kingstone Companies, Inc.",monitor,mecanic,2026-12-14
+2026-11-17,KSPI,Joint Stock Company Kaspi.kz,interesting,gbl,2026-12-14
+2026-11-17,NOW,"ServiceNow, Inc.",monitor,mecanic,2026-12-14
+2026-11-17,OGC,OceanaGold Corporation,avoid,gbl,2026-12-14
+2026-11-17,ORI,Old Republic International Corporation,monitor,mecanic,2026-12-14
+2026-11-17,ORNAV,Orion Oyj Class A,monitor,gbl,2026-12-14
+2026-11-17,SKWD,"Skyward Specialty Insurance Group, Inc.",monitor,mecanic,2026-12-14
+2026-11-18,0245,MN Holdings Berhad,speculative,gbl,2026-12-14
+2026-11-18,062040,"Sanil Electric Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-18,064350,Hyundai Rotem Company,monitor,gbl,2026-12-14
+2026-11-18,2327,Yageo Corporation,monitor,gbl,2026-12-14
+2026-11-18,3303,Univacco Technology Inc.,interesting,gbl,2026-12-14
+2026-11-18,3357,"TAI-TECH Advanced Electronics Co., Ltd.",speculative,gbl,2026-12-14
+2026-11-18,3533,"Lotes Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-18,5439,"First Hi-tec Enterprise Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-18,6532,"Calitech Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-18,8936,"Kuo Toong International Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-18,AXS,AXIS Capital Holdings Limited,monitor,mecanic,2026-12-14
+2026-11-18,BLCO,Bausch + Lomb Corporation,avoid,mecanic,2026-12-14
+2026-11-18,CRMD,CorMedix Inc.,avoid,gbl,2026-12-14
+2026-11-18,DOX,Amdocs Limited,speculative,gbl,2026-12-14
+2026-11-18,GDDY,GoDaddy Inc.,monitor,mecanic,2026-12-14
+2026-11-18,IMI,IMI plc,monitor,gbl,2026-12-14
+2026-11-18,JNJ,Johnson & Johnson,monitor,mecanic,2026-12-14
+2026-11-18,NBIX,"Neurocrine Biosciences, Inc.",monitor,mecanic,2026-12-14
+2026-11-18,NOW,"ServiceNow, Inc.",speculative,gbl,2026-12-14
+2026-11-18,NRIM,"Northrim BanCorp, Inc.",interesting,mecanic,2026-12-14
+2026-11-18,NVDA,NVIDIA Corporation,monitor,gbl,2026-12-14
+2026-11-18,PYPL,"PayPal Holdings, Inc.",speculative,mecanic,2026-12-14
+2026-11-18,RDDT,"Reddit, Inc.",speculative,gbl,2026-12-14
+2026-11-18,UNH,UnitedHealth Group Incorporated,speculative,mecanic,2026-12-14
+2026-11-19,003720,"Samyoung Co., Ltd.",speculative,gbl,2026-12-14
+2026-11-19,098070,"Hantech Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-19,098120,"Micro Contact Solution Co., Ltd.",speculative,gbl,2026-12-14
+2026-11-19,145020,"Hugel, Inc.",monitor,gbl,2026-12-14
+2026-11-19,214150,CLASSYS Inc.,speculative,gbl,2026-12-14
+2026-11-19,6996,Forcelead Technology Corp.,interesting,mecanic,2026-12-14
+2026-11-19,APAM,Artisan Partners Asset Management Inc,speculative,mecanic,2026-12-14
+2026-11-19,ATYM,Atalaya Mining Copper SA,speculative,gbl,2026-12-14
+2026-11-19,MOSHI,Moshi Moshi Retail Corporation Public Company Limited,buy,gbl,2026-12-14
+2026-11-19,NET,Cloudflare Inc Class A,speculative,mecanic,2026-12-14
+2026-11-19,PALI,Ronesans Gayrimenkul Yatirim A.S.,monitor,mecanic,2026-12-14
+2026-11-19,SAND,Sandvik AB (publ),monitor,gbl,2026-12-14
+2026-11-19,XZO,"Exzeo Group, Inc.",monitor,mecanic,2026-12-14
+2026-11-19,ZIJMY,"Zijin Mining Group Co., Ltd. (ADR neponsorizat, 1 ADR = 20 acțiuni H 2899.HK)",monitor,gbl,2026-12-14
+2026-11-20,6138,Anpec Electronics Corporation,monitor,gbl,2026-12-14
+2026-11-20,6996,Forcelead Technology Corp.,interesting,gbl,2026-12-14
+2026-11-20,CPA,"Copa Holdings, S.A.",interesting,gbl,2026-12-14
+2026-11-20,LLY,Eli Lilly and Company,interesting,gbl,2026-12-14
+2026-11-20,MWA,"Mueller Water Products, Inc.",monitor,gbl,2026-12-14
+2026-11-20,ONON,On Holding AG,monitor,gbl,2026-12-14
+2026-11-21,005930,"Samsung Electronics Co., Ltd.",speculative,gbl,2026-12-14
+2026-11-21,053610,"Protec Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-21,101160,"Worldex Industry & Trading Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-21,1093,CSPC Pharmaceutical Group Limited,interesting,gbl,2026-12-14
+2026-11-21,2330,"Taiwan Semiconductor Manufacturing Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-21,2493,"Ampoc Far-East Co., Ltd.",speculative,gbl,2026-12-14
+2026-11-21,3356,GeoVision Inc.,speculative,gbl,2026-12-14
+2026-11-21,3551,Shih Her Technologies Inc.,speculative,gbl,2026-12-14
+2026-11-21,3665,BizLink Holding Inc.,monitor,gbl,2026-12-14
+2026-11-21,3689,U.D. Electronic Corp.,interesting,gbl,2026-12-14
+2026-11-21,5269,ASMedia Technology Inc.,speculative,gbl,2026-12-14
+2026-11-21,6442,EZconn Corporation,monitor,gbl,2026-12-14
+2026-11-21,6548,"Chang Wah Technology Co., Ltd.",speculative,gbl,2026-12-14
+2026-11-21,6996,Forcelead Technology Corp.,interesting,mecanic,2026-12-14
+2026-11-21,8091,Feedback Technology Corp.,speculative,gbl,2026-12-14
+2026-11-21,ACIC,American Coastal Insurance Corporation,monitor,mecanic,2026-12-14
+2026-11-21,AJB,AJ Bell plc,buy,gbl,2026-12-14
+2026-11-21,AMAT,"Applied Materials, Inc.",monitor,mecanic,2026-12-14
+2026-11-21,ANT,"Anthropic, PBC",avoid,gbl,2026-12-14
+2026-11-21,BSX,Boston Scientific Corporation,monitor,mecanic,2026-12-14
+2026-11-21,CEPU,Central Puerto S.A.,monitor,gbl,2026-12-14
+2026-11-21,CMTV,Community Bancorp.,monitor,mecanic,2026-12-14
+2026-11-21,DLO,DLocal Limited,monitor,gbl,2026-12-14
+2026-11-21,GCBC,"Greene County Bancorp, Inc.",interesting,mecanic,2026-12-14
+2026-11-21,INCY,Incyte Corporation,speculative,mecanic,2026-12-14
+2026-11-21,MAIR,Madison Air Solutions Corporation,avoid,mecanic,2026-12-14
+2026-11-21,TLV,Banca Transilvania S.A.,interesting,gbl,2026-12-14
+2026-11-21,TSM,Taiwan Semiconductor Manufacturing Company Limited,interesting,gbl,2026-12-14
+2026-11-21,VINP,Vinci Compass Investments Ltd.,speculative,gbl,2026-12-14
+2026-11-22,041830,"InBody Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-22,1651,Precision Tsugami (China) Corporation Limited,buy,gbl,2026-12-14
+2026-11-22,6691,"Yankey Engineering Co., Ltd. (洋基工程)",interesting,gbl,2026-12-14
+2026-11-22,6944,Mega Union Technology Inc. (兆聯實業),interesting,gbl,2026-12-14
+2026-11-22,AMAT,"Applied Materials, Inc.",monitor,gbl,2026-12-14
+2026-11-22,ANTO,Antofagasta plc,monitor,gbl,2026-12-14
+2026-11-22,HRMY,"Harmony Biosciences Holdings, Inc.",monitor,mecanic,2026-12-14
+2026-11-22,INTU,Intuit Inc.,interesting,gbl,2026-12-14
+2026-11-22,MU,"Micron Technology, Inc.",speculative,gbl,2026-12-14
+2026-11-22,NORBT,Norbit ASA,interesting,gbl,2026-12-14
+2026-11-22,SII,Sprott Inc.,monitor,gbl,2026-12-14
+2026-11-22,SPCX,Space Exploration Technologies Corp.,avoid,gbl,2026-12-14
+2026-11-23,BVN,Compania de Minas Buenaventura S.A.A.,speculative,gbl,2026-12-14
+2026-11-23,CAAP,Corporacion America Airports S.A.,monitor,gbl,2026-12-14
+2026-11-23,DDI,"DoubleDown Interactive Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-23,ERO,Ero Copper Corp.,speculative,gbl,2026-12-14
+2026-11-23,EVS,EVS Broadcast Equipment SA,interesting,gbl,2026-12-14
+2026-11-23,FSBC,Five Star Bancorp,interesting,mecanic,2026-12-14
+2026-11-23,OBT,"Orange County Bancorp, Inc.",monitor,mecanic,2026-12-14
+2026-11-23,PDEX,"Pro-Dex, Inc.",monitor,gbl,2026-12-14
+2026-11-24,009450,"Kyung Dong Navien Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-24,6753,"Lungteh Shipbuilding Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-24,6922,"Neousys Technology, Inc.",monitor,gbl,2026-12-14
+2026-11-24,ALQ,ALS Limited,monitor,gbl,2026-12-14
+2026-11-24,CBOE,"Cboe Global Markets, Inc.",monitor,mecanic,2026-12-14
+2026-11-24,HIG,"The Hartford Insurance Group, Inc.",interesting,mecanic,2026-12-14
+2026-11-24,PBK,Patria Bank S.A.,speculative,gbl,2026-12-14
+2026-11-24,TME,Tencent Music Entertainment Group,monitor,gbl,2026-12-14
+2026-11-25,0OJC,Gjensidige Forsikring ASA,monitor,gbl,2026-12-14
+2026-11-25,326030,"SK Biopharmaceuticals Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-25,ACGL,Arch Capital Group Ltd.,monitor,mecanic,2026-12-14
+2026-11-25,AEF,Australian Ethical Investment Limited,interesting,gbl,2026-12-14
+2026-11-25,BPAC11,Banco BTG Pactual S.A.,interesting,gbl,2026-12-14
+2026-11-25,DBOXF,D-BOX Technologies Inc.,monitor,gbl,2026-12-14
+2026-11-25,DUOL,"Duolingo, Inc.",speculative,mecanic,2026-12-14
+2026-11-25,GPMXY,Grupo Mexico S.A.B. de C.V.,interesting,gbl,2026-12-14
+2026-11-26,039420,KL-Net Corp.,buy,gbl,2026-12-14
+2026-11-26,3393,Wasion Holdings Limited,monitor,gbl,2026-12-14
+2026-11-26,3998,Bosideng International Holdings Limited,buy,gbl,2026-12-14
+2026-11-26,ABNB,"Airbnb, Inc.",monitor,mecanic,2026-12-14
+2026-11-26,AMZN,Amazon.com Inc,interesting,gbl,2026-12-14
+2026-11-26,ANF,Abercrombie & Fitch Co.,monitor,gbl,2026-12-14
+2026-11-26,BAC,Bank of America Corporation,monitor,gbl,2026-12-14
+2026-11-26,CHCI,"Comstock Holding Companies, Inc.",interesting,mecanic,2026-12-14
+2026-11-26,CRWV,"CoreWeave, Inc.",avoid,gbl,2026-12-14
+2026-11-26,DAC,Danaos Corporation,monitor,gbl,2026-12-14
+2026-11-26,ESEA,Euroseas Ltd.,monitor,gbl,2026-12-14
+2026-11-26,IDXX,"IDEXX Laboratories, Inc.",monitor,gbl,2026-12-14
+2026-11-26,ITRN,Ituran Location and Control Ltd.,interesting,gbl,2026-12-14
+2026-11-26,MSFT,Microsoft Corporation,interesting,gbl,2026-12-14
+2026-11-26,NVO,Novo Nordisk A/S,monitor,gbl,2026-12-14
+2026-11-26,TGMA3,Tegma Gestão Logística S.A.,monitor,gbl,2026-12-14
+2026-11-26,UVV,Universal Corporation,monitor,gbl,2026-12-14
+2026-11-26,V,Visa Inc.,interesting,gbl,2026-12-14
+2026-11-27,039420,KL-Net Corp.,buy,gbl,2026-12-14
+2026-11-27,CMCX,CMC Markets Plc,interesting,gbl,2026-12-14
+2026-11-27,CRH,CRH plc,monitor,gbl,2026-12-14
+2026-11-27,FSLR,"First Solar, Inc.",speculative,mecanic,2026-12-14
+2026-11-27,NMIH,"NMI Holdings, Inc.",monitor,mecanic,2026-12-14
+2026-11-27,TRP,Teraplast S.A.,avoid,gbl,2026-12-14
+2026-11-28,6197,"Jess-Link Products Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-28,9639,"Sankyo Frontier Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-28,CBNK,"Capital Bancorp, Inc.",monitor,mecanic,2026-12-14
+2026-11-28,FLEX,Flex Ltd.,speculative,gbl,2026-12-14
+2026-11-28,HG,"Hamilton Insurance Group, Ltd.",monitor,gbl,2026-12-14
+2026-11-28,PDD,PDD Holdings Inc.,monitor,gbl,2026-12-14
+2026-11-28,PLTR,Palantir Technologies Inc.,monitor,mecanic,2026-12-14
+2026-11-29,1497,"Xiamen Yan Palace Bird's Nest Industry Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-29,3316,Binjiang Service Group Co. Ltd.,interesting,gbl,2026-12-14
+2026-11-29,461300,"i-Scream Media Co., Ltd.",buy,gbl,2026-12-14
+2026-11-29,5511,"Te Chang Construction Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-29,6788,"Brillian Network & Automation Integrated System Co., Ltd.",monitor,gbl,2026-12-14
+2026-11-29,DMAS,PT Puradelta Lestari Tbk,interesting,gbl,2026-12-14
+2026-11-29,LVWD,"LiveWorld, Inc.",avoid,gbl,2026-12-14
+2026-11-29,PRDO,Perdoceo Education Corporation,monitor,mecanic,2026-12-14
+2026-11-30,2373,Beauty Farm Medical and Health Industry Inc.,interesting,gbl,2026-12-14
+2026-11-30,3416,Winmate Inc.,interesting,gbl,2026-12-14
+2026-11-30,5511,"Te Chang Construction Co., Ltd.",interesting,gbl,2026-12-14
+2026-11-30,7033,"Management Solutions co.,Ltd.",interesting,gbl,2026-12-14
+2026-11-30,7805,"QNAP Systems, Inc.",interesting,gbl,2026-12-14
+2026-11-30,ADYEY,Adyen N.V. Unsponsored ADR,buy,gbl,2026-12-14
+2026-11-30,USAR,"USA Rare Earth, Inc.",avoid,gbl,2026-12-14
+2026-12-01,4369,Tri Chemical Laboratories Inc.,interesting,gbl,2026-12-14
+2026-12-01,CINF,Cincinnati Financial Corporation,monitor,mecanic,2026-12-14
+2026-12-01,CNC,Centene Corporation,avoid,mecanic,2026-12-14
+2026-12-01,MTY,MTY Food Group Inc.,monitor,gbl,2026-12-14
+2026-12-01,QCOM,QUALCOMM Incorporated,speculative,gbl,2026-12-14
+2026-12-02,0ND5,,monitor,mecanic,2026-12-14
+2026-12-02,6781,"Advanced Energy Solution Holding Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-02,AFMJF,Alphamin Resources Corp.,monitor,gbl,2026-12-14
+2026-12-02,TAPG,PT Triputra Agro Persada Tbk,monitor,gbl,2026-12-14
+2026-12-03,1INN,innoscripta SE,interesting,gbl,2026-12-14
+2026-12-03,2020,ANTA Sports Products Ltd,buy,gbl,2026-12-14
+2026-12-03,BKNG,Booking Holdings Inc.,interesting,gbl,2026-12-14
+2026-12-03,BLBD,Blue Bird Corporation,speculative,gbl,2026-12-14
+2026-12-03,DCI,"Donaldson Company, Inc.",monitor,gbl,2026-12-14
+2026-12-03,HUG,"Huuuge, Inc.",interesting,gbl,2026-12-14
+2026-12-03,LRCX,Lam Research Corporation,monitor,mecanic,2026-12-14
+2026-12-03,REZI,"Resideo Technologies, Inc.",speculative,mecanic,2026-12-14
+2026-12-03,SNDK,Sandisk Corporation,speculative,gbl,2026-12-14
+2026-12-03,SSD,"Simpson Manufacturing Co., Inc.",monitor,mecanic,2026-12-14
+2026-12-03,TCOM,Trip.com Group Limited,speculative,gbl,2026-12-14
+2026-12-03,UTGN,"UTG, Inc.",speculative,gbl,2026-12-14
+2026-12-04,1837,Natural Food International Holding Limited,buy,gbl,2026-12-14
+2026-12-04,2020,ANTA Sports Products Ltd,buy,gbl,2026-12-14
+2026-12-04,HUG,"Huuuge, Inc.",interesting,gbl,2026-12-14
+2026-12-04,TSLA,"Tesla, Inc.",avoid,mecanic,2026-12-14
+2026-12-05,067920,IGLOO Corporation,speculative,gbl,2026-12-14
+2026-12-05,069510,ESTec Corporation,monitor,gbl,2026-12-14
+2026-12-05,0ND5,,monitor,mecanic,2026-12-14
+2026-12-05,5246,Westports Holdings Berhad,interesting,gbl,2026-12-14
+2026-12-05,AFL,Aflac Incorporated,monitor,mecanic,2026-12-14
+2026-12-05,AZN,AstraZeneca PLC,monitor,gbl,2026-12-14
+2026-12-05,INSP,"Inspire Medical Systems, Inc.",speculative,mecanic,2026-12-14
+2026-12-05,SMCI,"Super Micro Computer, Inc.",speculative,mecanic,2026-12-14
+2026-12-05,SNX,Premium Snacks Nordic AB (publ),interesting,gbl,2026-12-14
+2026-12-05,UVE,"Universal Insurance Holdings, Inc.",interesting,mecanic,2026-12-14
+2026-12-06,069510,ESTec Corporation,monitor,gbl,2026-12-14
+2026-12-06,0ND5,,monitor,mecanic,2026-12-14
+2026-12-06,6944,Mega Union Technology Inc. (兆聯實業),monitor,gbl,2026-12-14
+2026-12-06,ACES,PT Aspirasi Hidup Indonesia Tbk,monitor,gbl,2026-12-14
+2026-12-06,AJB,AJ Bell plc,buy,gbl,2026-12-14
+2026-12-06,BEIA-B,Beijer Alma AB Class B,monitor,gbl,2026-12-14
+2026-12-06,CRM,"Salesforce, Inc.",speculative,gbl,2026-12-14
+2026-12-06,HLUN_B,H. Lundbeck A/S clasa B,monitor,gbl,2026-12-14
+2026-12-06,KINS,"Kingstone Companies, Inc.",interesting,mecanic,2026-12-14
+2026-12-06,LSIP,PT Perusahaan Perkebunan London Sumatra Indonesia Tbk,monitor,gbl,2026-12-14
+2026-12-06,ORI,Old Republic International Corporation,monitor,mecanic,2026-12-14
+2026-12-06,PRI,"Primerica, Inc.",interesting,mecanic,2026-12-14
+2026-12-06,PRX,Prosus N.V.,monitor,gbl,2026-12-14
+2026-12-06,SKWD,"Skyward Specialty Insurance Group, Inc.",monitor,mecanic,2026-12-14
+2026-12-06,SLS,"SELLAS Life Sciences Group, Inc.",avoid,gbl,2026-12-14
+2026-12-07,0175,Geely Automobile Holdings Limited,monitor,gbl,2026-12-14
+2026-12-07,0ND5,,monitor,mecanic,2026-12-14
+2026-12-07,1318,"Mao Geping Cosmetics Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-07,2601,"China Pacific Insurance (Group) Co., Ltd. Class H",interesting,gbl,2026-12-14
+2026-12-07,2628,China Life Insurance Company Limited,interesting,gbl,2026-12-14
+2026-12-07,3750,"Contemporary Amperex Technology Co., Limited (Clasa H)",interesting,gbl,2026-12-14
+2026-12-07,4368,"Fuso Chemical Co., Ltd.",monitor,gbl,2026-12-14
+2026-12-07,4519,"Chugai Pharmaceutical Co., Ltd.",monitor,gbl,2026-12-14
+2026-12-07,5334,"Niterra Co., Ltd.",monitor,gbl,2026-12-14
+2026-12-07,7103,Spritzer Bhd.,buy,gbl,2026-12-14
+2026-12-07,9981,"Shenzhen Woer Heat-Shrinkable Material Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-07,ACIC,American Coastal Insurance Corporation,monitor,gbl,2026-12-14
+2026-12-07,ADSK,"Autodesk, Inc.",monitor,mecanic,2026-12-14
+2026-12-07,AVARDA,Avarda Bank AB (publ),interesting,gbl,2026-12-14
+2026-12-07,AXS,AXIS Capital Holdings Limited,monitor,gbl,2026-12-14
+2026-12-07,AZN,AstraZeneca PLC,monitor,gbl,2026-12-14
+2026-12-07,CBNK,"Capital Bancorp, Inc.",monitor,gbl,2026-12-14
+2026-12-07,CBOE,"Cboe Global Markets, Inc.",monitor,gbl,2026-12-14
+2026-12-07,CMTV,Community Bancorp.,monitor,gbl,2026-12-14
+2026-12-07,EVER,"EverQuote, Inc. Class A",speculative,mecanic,2026-12-14
+2026-12-07,FHI,"Federated Hermes, Inc. Class B",monitor,gbl,2026-12-14
+2026-12-07,FSBC,Five Star Bancorp,interesting,gbl,2026-12-14
+2026-12-07,GDDY,GoDaddy Inc.,monitor,gbl,2026-12-14
+2026-12-07,HCI,"HCI Group, Inc.",interesting,gbl,2026-12-14
+2026-12-07,HIG,"The Hartford Insurance Group, Inc.",monitor,gbl,2026-12-14
+2026-12-07,INLF,INLIF Limited,avoid,gbl,2026-12-14
+2026-12-07,JNJ,Johnson & Johnson,speculative,gbl,2026-12-14
+2026-12-07,KINS,"Kingstone Companies, Inc.",monitor,gbl,2026-12-14
+2026-12-07,LRCX,Lam Research Corporation,monitor,gbl,2026-12-14
+2026-12-07,META,"Meta Platforms, Inc.",monitor,gbl,2026-12-14
+2026-12-07,NCKL,PT Trimegah Bangun Persada Tbk (Harita Nickel),monitor,gbl,2026-12-14
+2026-12-07,OBT,"Orange County Bancorp, Inc.",monitor,gbl,2026-12-14
+2026-12-07,SPSY,Spectra Systems Corporation,speculative,gbl,2026-12-14
+2026-12-07,SRB,Serabi Gold plc,speculative,gbl,2026-12-14
+2026-12-07,SSD,"Simpson Manufacturing Co., Inc.",monitor,gbl,2026-12-14
+2026-12-07,WAF,West African Resources Limited,interesting,gbl,2026-12-14
+2026-12-07,ZM,"Zoom Video Communications, Inc.",speculative,gbl,2026-12-14
+2026-12-08,0ND5,,monitor,mecanic,2026-12-14
+2026-12-08,100120,"Vieworks Co., Ltd.",monitor,gbl,2026-12-14
+2026-12-08,100840,"SNT Energy Co., Ltd.",monitor,gbl,2026-12-14
+2026-12-08,123330,"Genic Co., Ltd.",monitor,gbl,2026-12-14
+2026-12-08,179290,"M.I.TECH Co., Ltd",monitor,gbl,2026-12-14
+2026-12-08,2645,Evergreen Aviation Technologies Corporation,interesting,gbl,2026-12-14
+2026-12-08,2816,"Union Insurance Co., Ltd. (旺旺友聯產物保險)",monitor,gbl,2026-12-14
+2026-12-08,376300,"Dear U Co., Ltd.",speculative,gbl,2026-12-14
+2026-12-08,445180,"Purit Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-08,5288,"Eurocharm Holdings Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-08,6383,"Daifuku Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-08,AAPL,Apple Inc.,monitor,gbl,2026-12-14
+2026-12-08,ABNB,"Airbnb, Inc.",monitor,gbl,2026-12-14
+2026-12-08,ACES,PT Aspirasi Hidup Indonesia Tbk,monitor,gbl,2026-12-14
+2026-12-08,ADSK,"Autodesk, Inc.",monitor,gbl,2026-12-14
+2026-12-08,AFL,Aflac Incorporated,monitor,gbl,2026-12-14
+2026-12-08,AFYA,Afya Limited,monitor,gbl,2026-12-14
+2026-12-08,AGX,"Argan, Inc.",monitor,gbl,2026-12-14
+2026-12-08,ANF,Abercrombie & Fitch Co.,monitor,gbl,2026-12-14
+2026-12-08,BKE,"The Buckle, Inc.",interesting,mecanic,2026-12-14
+2026-12-08,BLCO,Bausch + Lomb Corporation,avoid,mecanic,2026-12-14
+2026-12-08,CF,"CF Industries Holdings, Inc.",monitor,gbl,2026-12-14
+2026-12-08,CHCI,"Comstock Holding Companies, Inc.",monitor,gbl,2026-12-14
+2026-12-08,CRUS,"Cirrus Logic, Inc.",monitor,gbl,2026-12-14
+2026-12-08,ELMD,"Electromed, Inc.",interesting,gbl,2026-12-14
+2026-12-08,EVR,Evercore Inc. Class A,speculative,mecanic,2026-12-14
+2026-12-08,FFH,Fairfax Financial Holdings Limited,monitor,gbl,2026-12-14
+2026-12-08,HACK,Hacksaw AB (publ),buy,gbl,2026-12-14
+2026-12-08,HLNE,Hamilton Lane Incorporated Class A,monitor,gbl,2026-12-14
+2026-12-08,HRMY,"Harmony Biosciences Holdings, Inc.",monitor,gbl,2026-12-14
+2026-12-08,MRD,Melcor Developments Ltd.,interesting,gbl,2026-12-14
+2026-12-08,NBIX,"Neurocrine Biosciences, Inc.",monitor,gbl,2026-12-14
+2026-12-08,NVDA,NVIDIA Corporation,monitor,gbl,2026-12-14
+2026-12-08,PLTR,Palantir Technologies Inc.,monitor,gbl,2026-12-14
+2026-12-08,PRDO,Perdoceo Education Corporation,monitor,gbl,2026-12-14
+2026-12-08,PRI,"Primerica, Inc.",interesting,gbl,2026-12-14
+2026-12-08,SKWD,"Skyward Specialty Insurance Group, Inc.",interesting,gbl,2026-12-14
+2026-12-08,TOTS3,TOTVS S.A.,monitor,gbl,2026-12-14
+2026-12-08,UNFI,"United Natural Foods, Inc.",speculative,gbl,2026-12-14
+2026-12-08,VCTR,"Victory Capital Holdings, Inc. Class A",monitor,gbl,2026-12-14
+2026-12-08,WOR,"Worthington Enterprises, Inc.",interesting,gbl,2026-12-14
+2026-12-08,XZO,"Exzeo Group, Inc.",speculative,gbl,2026-12-14
+2026-12-08,ZIJMF,"Zijin Mining Group Co., Ltd. (linia OTC a acțiunilor H, 1:1 cu 2899.HK)",monitor,gbl,2026-12-14
+2026-12-09,003350,"Hankook Cosmetics Manufacturing Co., Ltd.",monitor,gbl,2026-12-14
+2026-12-09,071200,"INFINITT Healthcare Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-09,082920,"Vitzrocell Co., Ltd.",monitor,gbl,2026-12-14
+2026-12-09,0ND5,,monitor,mecanic,2026-12-14
+2026-12-09,110990,DIT Corp.,monitor,gbl,2026-12-14
+2026-12-09,2421,"Sunonwealth Electric Machine Industry Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-09,2539,"Sakura Development Co., Ltd.",monitor,gbl,2026-12-14
+2026-12-09,264450,Ubiquoss Inc.,interesting,gbl,2026-12-14
+2026-12-09,265740,NFC Corporation,monitor,gbl,2026-12-14
+2026-12-09,2707,Formosa International Hotels Corporation,interesting,gbl,2026-12-14
+2026-12-09,3025,"Loop Telecommunication International, Inc.",monitor,gbl,2026-12-14
+2026-12-09,3679,"ZIGExN Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-09,383220,"F&F Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-09,5236,Sunplus Innovation Technology Inc. (凌陽創新科技),interesting,gbl,2026-12-14
+2026-12-09,5515,"Chien Kuo Construction Co., Ltd.",buy,gbl,2026-12-14
+2026-12-09,5522,"Farglory Land Development Co., Ltd.",monitor,gbl,2026-12-14
+2026-12-09,5536,Acter Group Corporation Limited,interesting,gbl,2026-12-14
+2026-12-09,6206,"Flytech Technology Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-09,7003,"Mitsui E&S Co., Ltd.",monitor,gbl,2026-12-14
+2026-12-09,7749,Intelligo Technology Inc.,monitor,gbl,2026-12-14
+2026-12-09,8016,Sitronix Technology Corporation,monitor,gbl,2026-12-14
+2026-12-09,8210,"Chenbro Micom Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-09,8390,Jiin Yeeh Ding Enterprises Corp.,speculative,gbl,2026-12-14
+2026-12-09,CRWD,"CrowdStrike Holdings, Inc. Class A",speculative,gbl,2026-12-14
+2026-12-09,CYRE3,Cyrela Brazil Realty S.A. Empreendimentos e Participações,monitor,gbl,2026-12-14
+2026-12-09,DOFG,DOF Group ASA,monitor,gbl,2026-12-14
+2026-12-09,FSG,Foresight Group Holdings Limited,monitor,gbl,2026-12-14
+2026-12-09,HLUN_B,H. Lundbeck A/S clasa B,monitor,gbl,2026-12-14
+2026-12-09,OGC,OceanaGold Corporation,avoid,gbl,2026-12-14
+2026-12-09,VZ,Verizon Communications Inc.,monitor,gbl,2026-12-14
+2026-12-09,XTB,XTB S.A.,monitor,gbl,2026-12-14
+2026-12-10,BSX,Boston Scientific Corporation,speculative,gbl,2026-12-14
+2026-12-10,GCBC,"Greene County Bancorp, Inc.",interesting,mecanic,2026-12-14
+2026-12-10,HLUN_A,H. Lundbeck A/S clasa A,monitor,gbl,2026-12-14
+2026-12-10,KRKG,"Krka, d. d., Novo mesto",interesting,gbl,2026-12-14
+2026-12-10,MAIR,Madison Air Solutions Corporation,avoid,mecanic,2026-12-14
+2026-12-10,NET,Cloudflare Inc Class A,speculative,mecanic,2026-12-14
+2026-12-10,NVDA,NVIDIA Corporation,monitor,gbl,2026-12-14
+2026-12-10,SNOW,Snowflake Inc.,avoid,mecanic,2026-12-14
+2026-12-10,VGNT,Versent PLC,speculative,gbl,2026-12-14
+2026-12-10,VOW,Volkswagen AG,speculative,gbl,2026-12-14
+2026-12-11,0ND5,,monitor,mecanic,2026-12-14
+2026-12-11,1837,Natural Food International Holding Limited,buy,gbl,2026-12-14
+2026-12-11,3983,"oRo Co., Ltd.",buy,gbl,2026-12-14
+2026-12-11,461300,"i-Scream Media Co., Ltd.",buy,gbl,2026-12-14
+2026-12-11,CPA,"Copa Holdings, S.A.",interesting,gbl,2026-12-14
+2026-12-11,INCY,Incyte Corporation,speculative,mecanic,2026-12-14
+2026-12-11,NVDA,NVIDIA Corporation,monitor,gbl,2026-12-14
+2026-12-11,UPS,"United Parcel Service, Inc.",speculative,gbl,2026-12-14
+2026-12-11,VALT,Valterra Platinum Limited,monitor,gbl,2026-12-14
+2026-12-12,0ND5,,monitor,mecanic,2026-12-14
+2026-12-12,2368,Gold Circuit Electronics Ltd,monitor,gbl,2026-12-14
+2026-12-12,AMAT,"Applied Materials, Inc.",monitor,gbl,2026-12-14
+2026-12-12,ANT,"Anthropic, PBC",avoid,gbl,2026-12-14
+2026-12-12,BUKS,Butler National Corporation,monitor,mecanic,2026-12-14
+2026-12-12,IHP,IntegraFin Holdings plc,monitor,gbl,2026-12-14
+2026-12-12,PUK,Prudential plc,buy,gbl,2026-12-14
+2026-12-12,TSM,Taiwan Semiconductor Manufacturing Company Limited,interesting,gbl,2026-12-14
+2026-12-12,UCBJY,UCB S.A.,interesting,gbl,2026-12-14
+2026-12-12,UMC,United Microelectronics Corporation,monitor,gbl,2026-12-14
+2026-12-12,USEA,United Maritime Corporation,avoid,gbl,2026-12-14
+2026-12-12,VINP,Vinci Compass Investments Ltd.,speculative,gbl,2026-12-14
+2026-12-13,030190,"NICE Information Service Co., Ltd.",interesting,gbl,2026-12-14
+2026-12-13,0ND5,,monitor,mecanic,2026-12-14
+2026-12-13,215A,"Timee, Inc.",monitor,gbl,2026-12-14
+2026-12-13,9436,Okinawa Cellular Telephone Company,interesting,gbl,2026-12-14
+2026-12-13,CEPU,Central Puerto S.A.,monitor,gbl,2026-12-14
+2026-12-13,DLO,DLocal Limited,monitor,gbl,2026-12-14
+2026-12-13,NMIH,"NMI Holdings, Inc.",monitor,gbl,2026-12-14
+2026-12-13,TIGR,UP Fintech Holding Limited,speculative,gbl,2026-12-14
+2026-12-13,TROW,"T. Rowe Price Group, Inc.",monitor,gbl,2026-12-14
+2026-12-14,0ND5,,monitor,mecanic,2026-12-14
+2026-12-14,6435,"Sinopower Semiconductor, Inc.",monitor,gbl,2026-12-14
+2026-12-14,MC,"LVMH Moët Hennessy - Louis Vuitton, SE",interesting,gbl,2026-12-14
