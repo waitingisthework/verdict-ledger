@@ -2319,3 +2319,15 @@ date,symbol,name,verdict,source,recorded
 2026-12-15,PLTR,Palantir Technologies Inc.,monitor,mecanic,2026-12-15
 2026-12-15,TILE,"Interface, Inc.",monitor,gbl,2026-12-15
 2026-12-15,TKA,thyssenkrupp AG,avoid,gbl,2026-12-15
+2026-12-16,033780,KT&G Corporation,monitor,gbl,2026-12-16
+2026-12-16,052400,"KONA I CO., LTD.",monitor,gbl,2026-12-16
+2026-12-16,0ND5,,monitor,mecanic,2026-12-16
+2026-12-16,ACGL,Arch Capital Group Ltd.,interesting,mecanic,2026-12-16
+2026-12-16,ADBE,Adobe Inc.,monitor,mecanic,2026-12-16
+2026-12-16,ASCCY,Asics Corporation,interesting,gbl,2026-12-16
+2026-12-16,DUOL,"Duolingo, Inc.",speculative,mecanic,2026-12-16
+2026-12-16,EBS,Erste Group Bank AG,interesting,gbl,2026-12-16
+2026-12-16,ETOR,eToro Group Ltd.,speculative,gbl,2026-12-16
+2026-12-16,ETS,EuroTeleSites AG,monitor,gbl,2026-12-16
+2026-12-16,TGN,S.N.T.G.N. Transgaz S.A.,monitor,gbl,2026-12-16
+2026-12-16,WDOFF,Wesdome Gold Mines Ltd.,speculative,gbl,2026-12-16
