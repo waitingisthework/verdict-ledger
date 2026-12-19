@@ -2343,3 +2343,12 @@ date,symbol,name,verdict,source,recorded
 2026-12-17,FSLR,"First Solar, Inc.",speculative,mecanic,2026-12-17
 2026-12-17,NVO,Novo Nordisk A/S,monitor,gbl,2026-12-18
 2026-12-18,0ND5,,monitor,mecanic,2026-12-18
+2026-12-18,AVGO,Broadcom Inc.,monitor,gbl,2026-12-19
+2026-12-19,0ND5,,monitor,mecanic,2026-12-19
+2026-12-19,2404,"United Integrated Services Co., Ltd.",monitor,gbl,2026-12-19
+2026-12-19,2471,Ares International Corp.,interesting,gbl,2026-12-19
+2026-12-19,6183,"BELLSYSTEM24 Holdings, Inc.",monitor,gbl,2026-12-19
+2026-12-19,CINF,Cincinnati Financial Corporation,monitor,mecanic,2026-12-19
+2026-12-19,CNC,Centene Corporation,avoid,mecanic,2026-12-19
+2026-12-19,ORNAV,Orion Oyj Class A,monitor,gbl,2026-12-19
+2026-12-19,SUNB,"Sunbelt Rentals Holdings, Inc.",monitor,gbl,2026-12-19
