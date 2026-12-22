@@ -2364,6 +2364,12 @@ date,symbol,name,verdict,source,recorded
 2026-12-20,STORY_B,Storytel AB (publ),monitor,gbl,2026-12-20
 2026-12-20,STRL,"Sterling Infrastructure, Inc.",monitor,gbl,2026-12-20
 2026-12-21,0ND5,,monitor,mecanic,2026-12-21
+2026-12-21,GSL,"Global Ship Lease, Inc.",monitor,gbl,2026-12-22
 2026-12-21,NKE,"NIKE, Inc.",speculative,mecanic,2026-12-21
 2026-12-21,REZI,"Resideo Technologies, Inc.",speculative,mecanic,2026-12-21
 2026-12-21,SQM,Sociedad Química y Minera de Chile S.A.,monitor,gbl,2026-12-21
+2026-12-21,USAR,"USA Rare Earth, Inc.",avoid,gbl,2026-12-22
+2026-12-22,IA,"Innovative Aerosystems, Inc.",monitor,mecanic,2026-12-22
+2026-12-22,LLY,Eli Lilly and Company,interesting,gbl,2026-12-22
+2026-12-22,SNAP,Snap Inc.,speculative,gbl,2026-12-22
+2026-12-22,TSLA,"Tesla, Inc.",avoid,mecanic,2026-12-22
