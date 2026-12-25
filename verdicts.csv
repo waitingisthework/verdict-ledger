@@ -2383,7 +2383,12 @@ date,symbol,name,verdict,source,recorded
 2026-12-23,SBC,SBC Medical Group Holdings Inc,speculative,gbl,2026-12-24
 2026-12-23,SF,Stifel Financial Corp.,monitor,gbl,2026-12-23
 2026-12-23,SHOP,Shopify Inc.,interesting,gbl,2026-12-23
+2026-12-24,036620,GAMSUNG Corporation,interesting,gbl,2026-12-25
+2026-12-24,7089,"for Startups, Inc.",interesting,gbl,2026-12-25
+2026-12-24,BLCO,Bausch + Lomb Corporation,avoid,gbl,2026-12-25
+2026-12-24,MAIR,Madison Air Solutions Corporation,speculative,gbl,2026-12-25
 2026-12-24,NORBT,Norbit ASA,interesting,gbl,2026-12-24
 2026-12-24,ORI,Old Republic International Corporation,monitor,mecanic,2026-12-24
 2026-12-24,SMCI,"Super Micro Computer, Inc.",speculative,mecanic,2026-12-24
 2026-12-24,UVE,"Universal Insurance Holdings, Inc.",monitor,mecanic,2026-12-24
+2026-12-25,EVER,"EverQuote, Inc. Class A",speculative,mecanic,2026-12-25
