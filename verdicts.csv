@@ -2317,6 +2317,7 @@ date,symbol,name,verdict,source,recorded
 2026-12-15,DRD,DRDGOLD Ltd (Sponsored ADR),interesting,gbl,2026-12-15
 2026-12-15,HESAY,Hermès International Société en commandite par actions,interesting,gbl,2026-12-15
 2026-12-15,PLTR,Palantir Technologies Inc.,monitor,mecanic,2026-12-15
+2026-12-15,SNOW,Snowflake Inc.,avoid,mecanic,2026-12-28
 2026-12-15,TILE,"Interface, Inc.",monitor,gbl,2026-12-15
 2026-12-15,TKA,thyssenkrupp AG,avoid,gbl,2026-12-15
 2026-12-16,033780,KT&G Corporation,monitor,gbl,2026-12-16
@@ -2402,11 +2403,22 @@ date,symbol,name,verdict,source,recorded
 2026-12-26,PYPL,"PayPal Holdings, Inc.",speculative,mecanic,2026-12-26
 2026-12-26,SCZM,Santacruz Silver Mining Ltd.,speculative,gbl,2026-12-26
 2026-12-27,0138,Zetrix AI Berhad (formerly MyEG Services),avoid,gbl,2026-12-27
+2026-12-27,212A,FIT EASY Inc.,interesting,gbl,2026-12-28
 2026-12-27,326030,"SK Biopharmaceuticals Co., Ltd.",interesting,gbl,2026-12-27
+2026-12-27,3496,"Azoom Co., Ltd.",buy,gbl,2026-12-28
+2026-12-27,7199,"Premium Group Co., Ltd.",speculative,gbl,2026-12-28
+2026-12-27,7906,"YONEX Co., Ltd.",buy,gbl,2026-12-28
 2026-12-27,AFYA,Afya Limited,monitor,gbl,2026-12-27
 2026-12-27,APAM,Artisan Partners Asset Management Inc,monitor,mecanic,2026-12-27
 2026-12-27,BPAC11,Banco BTG Pactual S.A.,interesting,gbl,2026-12-27
 2026-12-27,GCBC,"Greene County Bancorp, Inc.",interesting,mecanic,2026-12-27
+2026-12-27,NET,Cloudflare Inc Class A,speculative,gbl,2026-12-28
 2026-12-27,NRIM,"Northrim BanCorp, Inc.",interesting,mecanic,2026-12-27
 2026-12-27,RSG,"Republic Services, Inc.",monitor,gbl,2026-12-27
 2026-12-27,UNH,UnitedHealth Group Incorporated,speculative,mecanic,2026-12-27
+2026-12-28,7906,"YONEX Co., Ltd.",interesting,gbl,2026-12-28
+2026-12-28,AMZN,Amazon.com Inc,interesting,gbl,2026-12-28
+2026-12-28,INCY,Incyte Corporation,speculative,mecanic,2026-12-28
+2026-12-28,RJF,Raymond James Financial Inc,monitor,gbl,2026-12-28
+2026-12-28,RR,Rolls-Royce Holdings plc,speculative,gbl,2026-12-28
+2026-12-28,V,Visa Inc.,interesting,gbl,2026-12-28
