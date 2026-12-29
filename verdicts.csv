@@ -2416,9 +2416,20 @@ date,symbol,name,verdict,source,recorded
 2026-12-27,NRIM,"Northrim BanCorp, Inc.",interesting,mecanic,2026-12-27
 2026-12-27,RSG,"Republic Services, Inc.",monitor,gbl,2026-12-27
 2026-12-27,UNH,UnitedHealth Group Incorporated,speculative,mecanic,2026-12-27
+2026-12-28,3496,"Azoom Co., Ltd.",buy,gbl,2026-12-29
+2026-12-28,4387,"ZUU Co., Ltd.",avoid,gbl,2026-12-29
+2026-12-28,6222,"Shima Seiki Mfg., Ltd.",avoid,gbl,2026-12-29
 2026-12-28,7906,"YONEX Co., Ltd.",interesting,gbl,2026-12-28
 2026-12-28,AMZN,Amazon.com Inc,interesting,gbl,2026-12-28
+2026-12-28,AXS,AXIS Capital Holdings Limited,monitor,gbl,2026-12-29
+2026-12-28,AZN,AstraZeneca PLC,monitor,gbl,2026-12-29
+2026-12-28,GDDY,GoDaddy Inc.,monitor,gbl,2026-12-29
 2026-12-28,INCY,Incyte Corporation,speculative,mecanic,2026-12-28
 2026-12-28,RJF,Raymond James Financial Inc,monitor,gbl,2026-12-28
 2026-12-28,RR,Rolls-Royce Holdings plc,speculative,gbl,2026-12-28
+2026-12-28,TSE:3600,FUJIX Ltd.,speculative,gbl,2026-12-29
 2026-12-28,V,Visa Inc.,interesting,gbl,2026-12-28
+2026-12-29,CMCX,CMC Markets Plc,interesting,gbl,2026-12-29
+2026-12-29,CRH,CRH plc,monitor,gbl,2026-12-29
+2026-12-29,RIGL,Rigel Pharmaceuticals Inc,speculative,gbl,2026-12-29
+2026-12-29,RNL,Renault SA,speculative,gbl,2026-12-29
