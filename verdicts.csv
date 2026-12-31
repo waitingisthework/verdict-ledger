@@ -2437,6 +2437,7 @@ date,symbol,name,verdict,source,recorded
 2026-12-30,ASG,Assicurazioni Generali S.p.A.,interesting,gbl,2026-12-30
 2026-12-30,BMPS,Banca Monte dei Paschi di Siena S.p.A.,speculative,gbl,2026-12-30
 2026-12-30,ENEL,Enel SpA,speculative,gbl,2026-12-30
+2026-12-30,EVD,CTS Eventim AG & Co. KGaA,monitor,gbl,2026-12-31
 2026-12-30,FLEX,Flex Ltd.,speculative,gbl,2026-12-30
 2026-12-30,GOOGL,Alphabet Inc.,monitor,gbl,2026-12-30
 2026-12-30,ISP,Intesa Sanpaolo S.p.A.,buy,gbl,2026-12-30
@@ -2444,5 +2445,6 @@ date,symbol,name,verdict,source,recorded
 2026-12-30,PRY,Prysmian S.p.A.,monitor,gbl,2026-12-30
 2026-12-30,RACE,Ferrari N.V.,interesting,gbl,2026-12-30
 2026-12-30,RGTI,"Rigetti Computing, Inc.",avoid,gbl,2026-12-30
+2026-12-30,SPGDE,Springer Nature AG & Co. KGaA,interesting,gbl,2026-12-31
 2026-12-30,STMMI,STMicroelectronics N.V.,speculative,gbl,2026-12-30
 2026-12-30,UCG,UniCredit S.p.A.,interesting,gbl,2026-12-30
