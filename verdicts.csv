@@ -575,6 +575,7 @@ date,symbol,name,verdict,source,recorded
 2026-09-02,0Q99,ageas SA/NV,buy,import,2026-09-28
 2026-09-02,2458,Gala Technology Holding Limited,buy,import,2026-09-28
 2026-09-02,3316,Binjiang Service Group,strong_buy,import,2026-09-28
+2026-09-02,AGESY,ageas SA/NV (sponsored ADR),buy,import,2027-01-01
 2026-09-02,AYI,"Acuity Brands, Inc.",monitor,v31,2026-09-28
 2026-09-02,CB,Chubb Limited,interesting,v31,2026-09-28
 2026-09-02,DECK,Deckers Outdoor Corporation,interesting,v31,2026-09-28
@@ -609,6 +610,7 @@ date,symbol,name,verdict,source,recorded
 2026-09-03,THX,Thor Explorations Ltd.,interesting,v31,2026-09-28
 2026-09-04,0Q99,ageas SA/NV,monitor,v31,2026-09-28
 2026-09-04,1837,Natural Food International Holding Limited,buy,v31,2026-09-28
+2026-09-04,AGESY,ageas SA/NV (sponsored ADR),monitor,v31,2027-01-01
 2026-09-04,CGAU,Centerra Gold Inc.,speculative,v31,2026-09-28
 2026-09-04,CINF,Cincinnati Financial Corporation,speculative,v31,2026-09-28
 2026-09-04,DN,DN Agrar Group S.A.,speculative,v31,2026-09-28
@@ -740,6 +742,7 @@ date,symbol,name,verdict,source,recorded
 2026-09-06,AFL,Aflac Incorporated,monitor,v31,2026-09-28
 2026-09-06,AFMJF,Alphamin Resources Corp.,monitor,v31,2026-09-28
 2026-09-06,AFYA,Afya Limited,monitor,v31,2026-09-28
+2026-09-06,AGESY,ageas SA/NV (sponsored ADR),monitor,v31,2027-01-01
 2026-09-06,AGI,Alamos Gold Inc.,monitor,v31,2026-09-28
 2026-09-06,ALAB,"Astera Labs, Inc.",monitor,v31,2026-09-28
 2026-09-06,ALKEF,Alkane Resources Ltd,speculative,v31,2026-09-28
@@ -2344,6 +2347,7 @@ date,symbol,name,verdict,source,recorded
 2026-12-17,FSLR,"First Solar, Inc.",speculative,mecanic,2026-12-17
 2026-12-17,NVO,Novo Nordisk A/S,monitor,gbl,2026-12-18
 2026-12-18,0ND5,,monitor,mecanic,2026-12-18
+2026-12-18,AGESY,ageas SA/NV (sponsored ADR),monitor,gbl,2027-01-01
 2026-12-18,AVGO,Broadcom Inc.,monitor,gbl,2026-12-19
 2026-12-19,0ND5,,monitor,mecanic,2026-12-19
 2026-12-19,2404,"United Integrated Services Co., Ltd.",monitor,gbl,2026-12-19
@@ -2448,3 +2452,12 @@ date,symbol,name,verdict,source,recorded
 2026-12-30,SPGDE,Springer Nature AG & Co. KGaA,interesting,gbl,2026-12-31
 2026-12-30,STMMI,STMicroelectronics N.V.,speculative,gbl,2026-12-30
 2026-12-30,UCG,UniCredit S.p.A.,interesting,gbl,2026-12-30
+2026-12-31,300080,FLITTO Inc.,monitor,gbl,2027-01-01
+2026-12-31,7103,Spritzer Bhd.,monitor,gbl,2027-01-01
+2026-12-31,ADYEY,Adyen N.V.,interesting,gbl,2027-01-01
+2026-12-31,ASCCY,ASICS Corporation,interesting,gbl,2027-01-01
+2026-12-31,MYPS,"PLAYSTUDIOS, Inc.",avoid,gbl,2027-01-01
+2026-12-31,SPGDE,Springer Nature AG & Co. KGaA,monitor,gbl,2027-01-01
+2027-01-01,AFL,Aflac Incorporated,monitor,mecanic,2027-01-01
+2027-01-01,BLBD,Blue Bird Corporation,speculative,gbl,2027-01-01
+2027-01-01,INDV,"Supernus, Inc.",speculative,gbl,2027-01-01
